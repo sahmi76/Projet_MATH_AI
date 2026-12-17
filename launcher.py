@@ -16,7 +16,7 @@ def jouer(carte):
 app = tk.Tk()
 app.iconbitmap(str(ROOT / 'logo.ico'))
 app.title("Le Labyrinthe hante")
-app.geometry("760x460")
+app.geometry("760x540")
 app.resizable(False, False)
 app.configure(bg="#242437")
 
